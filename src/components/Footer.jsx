@@ -174,9 +174,10 @@ export const Footer = ({ onOpenDemo }) => {
             <h4 className="footer-col-title">{t.colContact}</h4>
             <div className="footer-contact-item">
               <Phone size={16} className="text-royal flex-shrink-0" style={{ marginTop: '2px' }} />
-              <div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem 0.65rem' }}>
                 <a href="tel:+919604001344" className="footer-phone-link">9604001344</a>
                 <a href="tel:+919657301344" className="footer-phone-link">9657301344</a>
+                <a href="tel:+917517999933" className="footer-phone-link">7517999933</a>
               </div>
             </div>
 
@@ -185,6 +186,18 @@ export const Footer = ({ onOpenDemo }) => {
               <a href="mailto:contact@mastermindmedias.com" className="footer-email-link">
                 contact@mastermindmedias.com
               </a>
+            </div>
+
+            <div className="footer-contact-item" style={{ marginTop: '0.6rem' }}>
+              <MapPin size={16} className="text-royal flex-shrink-0" style={{ marginTop: '2px' }} />
+              <div style={{ fontSize: '0.8125rem', color: '#94A3B8', lineHeight: 1.45 }}>
+                <div style={{ marginBottom: '0.4rem' }}>
+                  <strong style={{ color: '#E2E8F0' }}>Kharadi Branch:</strong> 404, B Wing, City Vista, Kharadi, Pune - 411014
+                </div>
+                <div>
+                  <strong style={{ color: '#E2E8F0' }}>Vishrantwadi Branch:</strong> Office 106, A Wing, Shoppers Orbit, Vishrantwadi, Pune - 411015
+                </div>
+              </div>
             </div>
 
             <div className="footer-whatsapp-action">

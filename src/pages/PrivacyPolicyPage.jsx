@@ -76,8 +76,9 @@ export const PrivacyPolicyPage = () => {
               </h3>
               <p style={{ fontSize: '0.95rem', color: '#4B5563', lineHeight: 1.6, margin: 0 }}>
                 <strong>Mastermind Media</strong><br />
-                404, 4th Floor, B Wing, City Vista, Kharadi, Pune – 411014, Maharashtra.<br />
-                Telephone: <a href="tel:+919604001344" style={{ color: 'var(--color-royal-blue)' }}>+91 96040 01344</a> / <a href="tel:+919657301344" style={{ color: 'var(--color-royal-blue)' }}>+91 96573 01344</a><br />
+                <strong>Kharadi Office (Head Office):</strong> 404, 4th Floor, B Wing, City Vista, Kharadi, Pune – 411014, Maharashtra.<br />
+                <strong>Vishrantwadi Office:</strong> Office No - 106, A Wing, 1st Floor, Near Dominos Pizza, Shoppers Orbit, Vishrantwadi, Pune - 411015.<br />
+                Telephone: <a href="tel:+919604001344" style={{ color: 'var(--color-royal-blue)' }}>+91 96040 01344</a> / <a href="tel:+919657301344" style={{ color: 'var(--color-royal-blue)' }}>+91 96573 01344</a> / <a href="tel:+917517999933" style={{ color: 'var(--color-royal-blue)' }}>+91 75179 99933</a><br />
                 Email: <a href="mailto:contact@mastermindmedias.com" style={{ color: 'var(--color-royal-blue)' }}>contact@mastermindmedias.com</a>
               </p>
             </div>

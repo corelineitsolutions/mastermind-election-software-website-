@@ -7,7 +7,8 @@ import {
   MessageCircle, 
   Clock, 
   ShieldCheck,
-  ArrowRight
+  ArrowRight,
+  MapPin
 } from 'lucide-react';
 
 export const ContactSection = () => {
@@ -27,6 +28,7 @@ export const ContactSection = () => {
       phoneTitle: "थेट संपर्क क्रमांक",
       phoneSub: "सोमवार ते शनिवार: सकाळी १०:०० – सायं ७:३०",
       phoneAction: "कॉल करा",
+      addressTitle: "कार्यालय पत्ते (पुणे)",
       formTitle: "मोफत सल्लामसलत बुक करा",
       formSubtitle: "खालील माहिती भरा. ही विनंती थेट आमच्या व्हॉट्सॲप नंबरवर पाठवली जाईल."
     },
@@ -43,6 +45,7 @@ export const ContactSection = () => {
       phoneTitle: "सीधा संपर्क नंबर",
       phoneSub: "सोमवार से शनिवार: प्रातः 10:00 – सायं 7:30",
       phoneAction: "कॉल करें",
+      addressTitle: "कार्यालय पते (पुणे)",
       formTitle: "मुफ्त परामर्श बुक करें",
       formSubtitle: "नीचे विवरण भरें। यह अनुरोध सीधे हमारे व्हाट्सएप नंबर पर भेजा जाएगा।"
     },
@@ -59,6 +62,7 @@ export const ContactSection = () => {
       phoneTitle: "Direct Contact Numbers",
       phoneSub: "Monday – Saturday: 10:00 AM – 7:30 PM IST",
       phoneAction: "Click to Call",
+      addressTitle: "Pune Office Locations",
       formTitle: "Request a Consultation",
       formSubtitle: "Fill out the details below. This inquiry will be dispatched directly to our WhatsApp War Room."
     }
@@ -138,7 +142,7 @@ export const ContactSection = () => {
                   {t.phoneSub}
                 </p>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '0.75rem' }}>
                   <a 
                     href="tel:+919604001344"
                     className="btn btn-secondary btn-sm"
@@ -155,6 +159,43 @@ export const ContactSection = () => {
                     <Phone size={14} />
                     <span>9657301344</span>
                   </a>
+                  <a 
+                    href="tel:+917517999933"
+                    className="btn btn-secondary btn-sm"
+                    style={{ justifyContent: 'center', width: '100%', fontWeight: 700 }}
+                  >
+                    <Phone size={14} />
+                    <span>7517999933</span>
+                  </a>
+                </div>
+              </div>
+
+              {/* 4. Office Locations (Both Pune Branches) */}
+              <div 
+                className="contact-detail-card" 
+                style={{ borderLeft: '4px solid var(--color-royal-blue)', padding: '1.25rem' }}
+              >
+                <div className="detail-card-header" style={{ marginBottom: '0.75rem' }}>
+                  <MapPin size={22} className="text-royal" />
+                  <h3 className="detail-card-title" style={{ fontSize: '1.1rem' }}>{t.addressTitle}</h3>
+                </div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+                  <div style={{ paddingBottom: '0.75rem', borderBottom: '1px solid #E2E8F0' }}>
+                    <div style={{ fontWeight: 700, fontSize: '0.875rem', color: 'var(--color-navy-dark)', marginBottom: '0.2rem' }}>
+                      📍 Kharadi Branch (Head Office)
+                    </div>
+                    <div style={{ fontSize: '0.8125rem', color: '#4B5563', lineHeight: 1.5 }}>
+                      404, 4th Floor, B Wing, City Vista, Kharadi, Pune – 411014, Maharashtra
+                    </div>
+                  </div>
+                  <div>
+                    <div style={{ fontWeight: 700, fontSize: '0.875rem', color: 'var(--color-navy-dark)', marginBottom: '0.2rem' }}>
+                      📍 Vishrantwadi Branch
+                    </div>
+                    <div style={{ fontSize: '0.8125rem', color: '#4B5563', lineHeight: 1.5 }}>
+                      Office No - 106, A Wing, 1st Floor, Near Dominos Pizza, Shoppers Orbit, Vishrantwadi, Pune - 411015
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

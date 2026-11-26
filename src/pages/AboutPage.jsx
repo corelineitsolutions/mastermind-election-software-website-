@@ -107,18 +107,35 @@ export const AboutPage = ({ onOpenDemo }) => {
       {/* Pune Headquarters Card */}
       <section className="section-padding" style={{ background: '#F5F7FB', borderTop: '1px solid #E5E7EB' }}>
         <div className="container">
-          <div style={{ maxWidth: '840px', margin: '0 auto', background: '#FFFFFF', padding: '3rem 2.5rem', borderRadius: '24px', border: '1px solid #E2E8F0', textAlign: 'center', boxShadow: 'var(--shadow-md)' }}>
+          <div style={{ maxWidth: '880px', margin: '0 auto', background: '#FFFFFF', padding: '3rem 2.5rem', borderRadius: '24px', border: '1px solid #E2E8F0', textAlign: 'center', boxShadow: 'var(--shadow-md)' }}>
             <div style={{ width: '3.75rem', height: '3.75rem', borderRadius: '50%', background: 'var(--color-royal-blue-subtle)', color: 'var(--color-royal-blue)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1.25rem auto' }}>
               <MapPin size={26} />
             </div>
             <h3 style={{ fontSize: '1.875rem', fontWeight: 800, color: 'var(--color-navy-dark)', marginBottom: '0.5rem' }}>
-              Visit Our Pune Headquarters
+              Visit Our Pune Offices
             </h3>
-            <p style={{ fontSize: '1.1rem', color: '#374151', lineHeight: 1.7, marginBottom: '1.75rem' }}>
-              <strong>Mastermind Media</strong><br />
-              404, 4th Floor, B Wing, City Vista, Kharadi, Pune – 411014, Maharashtra.
+            <p style={{ fontSize: '1.05rem', color: '#64748B', lineHeight: 1.6, marginBottom: '1.75rem' }}>
+              Connect with Mastermind Media at either of our Pune offices for war room planning, strategy consultations, and live software demos:
             </p>
-            <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.25rem', textAlign: 'left', marginBottom: '2rem' }}>
+              <div style={{ background: '#F8FAFC', padding: '1.5rem', borderRadius: '16px', border: '1px solid #E2E8F0' }}>
+                <div style={{ fontWeight: 800, fontSize: '1.05rem', color: 'var(--color-navy-dark)', marginBottom: '0.5rem' }}>
+                  🏢 Kharadi Branch (Head Office)
+                </div>
+                <p style={{ fontSize: '0.925rem', color: '#4B5563', lineHeight: 1.6, margin: 0 }}>
+                  404, 4th Floor, B Wing, City Vista, Kharadi, Pune – 411014, Maharashtra.
+                </p>
+              </div>
+              <div style={{ background: '#F8FAFC', padding: '1.5rem', borderRadius: '16px', border: '1px solid #E2E8F0' }}>
+                <div style={{ fontWeight: 800, fontSize: '1.05rem', color: 'var(--color-navy-dark)', marginBottom: '0.5rem' }}>
+                  🏢 Vishrantwadi Branch
+                </div>
+                <p style={{ fontSize: '0.925rem', color: '#4B5563', lineHeight: 1.6, margin: 0 }}>
+                  Office No - 106, A Wing, 1st Floor, Near Dominos Pizza, Shoppers Orbit, Vishrantwadi, Pune - 411015.
+                </p>
+              </div>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
               <a href="tel:+919604001344" className="btn btn-royal">
                 <Phone size={16} />
                 <span>Call 9604001344</span>
@@ -126,6 +143,10 @@ export const AboutPage = ({ onOpenDemo }) => {
               <a href="tel:+919657301344" className="btn btn-secondary">
                 <Phone size={16} />
                 <span>Call 9657301344</span>
+              </a>
+              <a href="tel:+917517999933" className="btn btn-secondary">
+                <Phone size={16} />
+                <span>Call 7517999933</span>
               </a>
               <a href="mailto:contact@mastermindmedias.com" className="btn btn-secondary">
                 <Mail size={16} />
